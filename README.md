@@ -79,3 +79,24 @@ The application can be installed on a supported mobile browser using its **Add t
 
    ```bash
    git clone https://github.com/Sivasindhuja/Khata-Ledger.git
+   ## Important Notes
+## Important Notes
+
+- Keep a backup of your records regularly.
+- Export existing records before changing devices or moving to a different browser origin.
+- When moving from the downloaded HTML version to the hosted application, export the old records first and import them into the new application.
+- WhatsApp reminders are prepared for manual review and sending. Messages are never sent automatically.
+
+## Project Goal
+
+Khata Ledger is built to solve a small but real problem: making everyday credit and payment tracking easier for small shop owners.
+
+The goal is simple — **less paperwork, easier tracking, and fewer missed payments.**
+
+## Repository
+
+GitHub: https://github.com/Sivasindhuja/Khata-Ledger
+
+---
+
+*Built with a focus on simplicity, practical use, and reliable everyday record-keeping.*
